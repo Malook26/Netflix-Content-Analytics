@@ -1,0 +1,16 @@
+# Office lock files
+~$*
+
+# Tableau backup and recovery files
+*.twbr
+Bookmarks/
+Logs/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
