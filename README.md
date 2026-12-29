@@ -4,6 +4,8 @@ Data Wrangling and Visualization course project.
 
 **Team:** Malek Hossam, Zein Eldin Amr, Mariam Tamer, Jomana Sherif
 
+**GitHub:** https://github.com/Malook26/Netflix-Content-Analytics
+
 We cleaned and analyzed the Netflix Movies and TV Shows dataset (8,807 titles) to see how Netflix grew,
 which countries and genres lead, who the top directors and actors are, and who the content is made for.
 
